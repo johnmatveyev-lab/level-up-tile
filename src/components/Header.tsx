@@ -88,7 +88,7 @@ export function Header() {
           "fixed inset-x-0 top-16 bottom-0 z-40 bg-ivory transition-transform duration-300 md:top-[4.5rem] lg:hidden",
           open ? "translate-x-0" : "translate-x-full pointer-events-none",
         )}
-        aria-hidden={!open}
+        inert={!open}
       >
         <nav className="flex h-full flex-col px-6 py-8" aria-label="Mobile">
           <div className="flex flex-col gap-1">
