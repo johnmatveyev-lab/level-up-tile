@@ -6,7 +6,7 @@ import { PageHero } from "@/components/PageHero";
 import { images } from "@/lib/data";
 import { CtaBand } from "@/components/CtaBand";
 
-export const Route = createFileRoute("/areas")({
+export const Route = createFileRoute("/areas/")({
   component: AreasPage,
   head: () => ({
     meta: buildMeta({

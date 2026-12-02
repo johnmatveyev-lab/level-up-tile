@@ -27,7 +27,6 @@ export const Route = createRootRoute({
       },
       { rel: "icon", href: "/favicon.ico", sizes: "any" },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-      { rel: "canonical", href: siteUrl + "/" },
       { rel: "sitemap", href: "/sitemap.xml", type: "application/xml" },
     ],
   }),
